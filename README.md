@@ -98,19 +98,6 @@ lavish/
         └── seller/           ← Dashboard, AddProduct, SellerProducts
 ```
 
----
-
-## 🎤 Presentation demo flow (suggested)
-
-1. Splash → Login (type anything) → **role onboarding** → pick **Seller**.
-2. Dashboard (show the stats) → **Add Product** → publish e.g. "Vintage Denim Jacket".
-3. Switch to **Buyer mode** → scroll Home → the new product is right at the top with a "New" tag. 🤯
-4. Open a product → add to bag → tweak quantity → **Checkout** → place order → success screen.
-5. Switch back to **Seller mode** → the dashboard now shows the order, revenue updated.
-6. Finish on Profile (order history) or Favorites.
-
----
-
 ## 👥 Team Lavender — who did what (documentation split)
 
 | # | Module | What it covers |
