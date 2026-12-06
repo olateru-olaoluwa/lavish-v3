@@ -68,10 +68,10 @@ export default function LoginScreen() {
           {error ? <Text style={styles.error}>{error}</Text> : null}
 
           <PrimaryButton title="Sign in" onPress={handleLogin} style={{ marginTop: 10 }} />
-          <Text style={styles.note}>Demo mode — any details will work ✨</Text>
+          <Text style={styles.note}>Any details will work ✨</Text>
         </View>
 
-        <Text style={styles.footer}>Team Lavender · BU-SEN 313 Mobile Application Design</Text>
+        <Text style={styles.footer}>Don't have an account? Sign up</Text>
       </ScrollView>
     </SafeAreaView>
   );
