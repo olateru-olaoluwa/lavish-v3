@@ -98,6 +98,7 @@ lavish/
         └── seller/           ← Dashboard, AddProduct, SellerProducts
 ```
 
+
 ## 👥 Team Lavender — who did what (documentation split)
 
 | # | Module | What it covers |
